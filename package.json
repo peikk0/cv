@@ -4,6 +4,6 @@
         "resumed": "^7.1.0"
     },
     "devDependencies": {
-        "puppeteer": "25.19.0"
+        "puppeteer": "26.0.0"
     }
 }
