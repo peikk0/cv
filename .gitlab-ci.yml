@@ -13,7 +13,7 @@ stages:
 .build:
   stage: build
   image:
-    name: ghcr.io/puppeteer/puppeteer:26.0.0@sha256:fc174f68cd5fee434175ff826920d18acc2116b552f3e69da8f55dd0aefc400c
+    name: ghcr.io/puppeteer/puppeteer:26.1.0@sha256:785d2215612f473b45c7969d1ef6128aed8bf716fb9bfa7694bc776e3346aab0
     entrypoint: [""]
   variables:
     PUPPETEER_SKIP_DOWNLOAD: "true"
